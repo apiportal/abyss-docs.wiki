@@ -7,7 +7,7 @@
     * [Modify Business API](https://github.com/apiportal/abyss-docs/wiki/Modify-Business-API)
   * Manage Proxy API
     * [Create Proxy API](https://github.com/apiportal/abyss-docs/wiki/Create-Proxy-API)
-    * Madify Proxy API
+    * [Modify Proxy API](https://github.com/apiportal/abyss-docs/wiki/Modify-Proxy-API)
 
 * Manage License
   * [API License](https://github.com/apiportal/abyss-docs/wiki/API-License)  
