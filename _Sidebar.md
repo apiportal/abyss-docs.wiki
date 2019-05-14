@@ -1,7 +1,7 @@
 [Home](https://github.com/apiportal/abyss-docs/wiki)
 * Manage API
   * [View APIs](https://github.com/apiportal/abyss-docs/wiki/View-APIs)
-  * Change API Lifecycle
+  * API Lifecycle
 
   * Manage Business API
     * [Register Business API](https://github.com/apiportal/abyss-docs/wiki/Register-Business-API)
