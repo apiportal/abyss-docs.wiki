@@ -21,7 +21,7 @@
   * Edit User İnformation
   * Manage Dashboard
   * Manage Notifications
-  * Manage Mails
+  * [Manage Mails](https://github.com/apiportal/abyss-docs/wiki/Manage-Mails)
   * Manage Widgets
   * [Signup to Abyss Platform](https://github.com/apiportal/abyss-docs/wiki/Signup-to-Abyss-Platform)
   * Reset Password
