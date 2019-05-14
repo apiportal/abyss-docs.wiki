@@ -17,6 +17,10 @@
   * [Create New Policy](https://github.com/apiportal/abyss-docs/wiki/Create-New-Policy)
   * [Manage Policy](https://github.com/apiportal/abyss-docs/wiki/Manage-Policy)
   * [Manage SLA](https://github.com/apiportal/abyss-docs/wiki/SLA-Management)
+
+* Manage Contracts
+
+
 * Manage User Profile
   * [Edit User Profile](https://github.com/apiportal/abyss-docs/wiki/Edit-User-Profile)
   * Manage Dashboard
