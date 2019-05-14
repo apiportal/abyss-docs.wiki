@@ -17,3 +17,4 @@
   * [Create New Policy](https://github.com/apiportal/abyss-docs/wiki/Create-New-Policy)
   * [Manage Policy](https://github.com/apiportal/abyss-docs/wiki/Manage-Policy)
   * [Manage SLA](https://github.com/apiportal/abyss-docs/wiki/SLA-Management)
+* Manage User Profile
