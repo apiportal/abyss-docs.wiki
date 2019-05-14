@@ -1,7 +1,7 @@
 [Home](https://github.com/apiportal/abyss-docs/wiki)
 * Manage API
   * Manage Business API
-    * Register Business API
+    * [Register Business API](https://github.com/apiportal/abyss-docs/wiki/Register-Business-API)
     * Modify Business API
 
 
