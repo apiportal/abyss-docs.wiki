@@ -8,4 +8,4 @@ Abyss Platform User can edit his own profile on My Profile page.
 
 ![my-profile](https://user-images.githubusercontent.com/46715554/57701387-916a9800-7664-11e9-8eb3-3730fe4e13d8.png)
 
-![profile-edit](https://user-images.githubusercontent.com/46715554/57704767-3d16e680-766b-11e9-85b7-41ea6f650e6b.png)
+![profile-edit](https://user-images.githubusercontent.com/46715554/57704959-941cbb80-766b-11e9-8e17-68cd2ee199de.png)
