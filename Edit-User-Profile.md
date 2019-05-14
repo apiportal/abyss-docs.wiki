@@ -4,3 +4,6 @@ Abyss Platform User can edit his own profile on My Profile page.
 * Click My Profile link
 * Edit any profile information
 * Click Save button
+
+
+![my-profile](https://user-images.githubusercontent.com/46715554/57701387-916a9800-7664-11e9-8eb3-3730fe4e13d8.png)
