@@ -4,4 +4,4 @@
   *  [Create New License](https://github.com/apiportal/abyss-docs/wiki/Create-New-License)
   * [Create New Policy](https://github.com/apiportal/abyss-docs/wiki/Create-New-Policy)
   * [Manage Policy](https://github.com/apiportal/abyss-docs/wiki/Manage-Policy)
-  * SLA Management
+  * [SLA Management](https://github.com/apiportal/abyss-docs/wiki/SLA-Management)
