@@ -18,7 +18,7 @@
   * [Manage Policy](https://github.com/apiportal/abyss-docs/wiki/Manage-Policy)
   * [Manage SLA](https://github.com/apiportal/abyss-docs/wiki/SLA-Management)
 * Manage User Profile
-  * Edit User Profile
+  * [Edit User Profile](https://github.com/apiportal/abyss-docs/wiki/Edit-User-Profile)
   * Manage Dashboard
   * Manage Notifications
   * [Manage Mails](https://github.com/apiportal/abyss-docs/wiki/Manage-Mails)
