@@ -18,3 +18,11 @@
   * [Manage Policy](https://github.com/apiportal/abyss-docs/wiki/Manage-Policy)
   * [Manage SLA](https://github.com/apiportal/abyss-docs/wiki/SLA-Management)
 * Manage User Profile
+  * Edit User İnformation
+  * Manage Dashboard
+  * Manage Notification
+  * Manage Widgets
+  * Signup to Abyss Platform
+  * Reset Password
+  * Change Password
+  * Forgot Password
