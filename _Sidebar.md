@@ -1,4 +1,4 @@
 Home
 * Manage License
   *  [Create New License](https://github.com/apiportal/abyss-docs/wiki/Create-License)
-  * Create New Policy
+  * [Create New Policy](https://github.com/apiportal/abyss-docs/wiki/Create-New-Policy)
