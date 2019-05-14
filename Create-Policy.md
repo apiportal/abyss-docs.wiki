@@ -1,0 +1,16 @@
+You can create a License by followinf steps:
+
+* Click MY Policies on menu tree
+* Click New Policy
+* Fill below fields
+** Policy Name
+** Desctiption
+
+* Select a Policy from templates
+* Toogle Active/Inactive below Open API Lifecycles
+
+** Policy Active on Proxy Request
+** Policy Active on Proxy Response
+** Policy Active on Business Request
+** Policy Active on Business Response
+* Click ADD button.
