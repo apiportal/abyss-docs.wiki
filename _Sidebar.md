@@ -38,7 +38,7 @@
      * [Create Organization](https://github.com/apiportal/abyss-docs/wiki/Create-Organization)
      * [Edit Organization](https://github.com/apiportal/abyss-docs/wiki/Edit-Ogranization)
      * [Add/Edit Organization Users]( https://github.com/apiportal/abyss-docs/wiki/Add-Edit-Organization-Users)
-  * Manage Roles
+  * [Manage Roles](https://github.com/apiportal/abyss-docs/wiki/Manage-Roles)
   * Manage Users
   * Manage Groups
   * Manage Approvals
