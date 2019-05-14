@@ -26,3 +26,5 @@
   * [Signup to Abyss Platform](https://github.com/apiportal/abyss-docs/wiki/Signup-to-Abyss-Platform)
   * [Change Password](https://github.com/apiportal/abyss-docs/wiki/Change-Password)
   * [Forgot Password](https://github.com/apiportal/abyss-docs/wiki/Forgot-Your-Password)
+
+* Manage Administration
