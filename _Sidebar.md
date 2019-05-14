@@ -1,6 +1,6 @@
 [Home](https://github.com/apiportal/abyss-docs/wiki)
 * Manage API
-  * View My Proxy APIs
+  * [View APIs](https://github.com/apiportal/abyss-docs/wiki/View-APIs)
 
   * Manage Business API
     * [Register Business API](https://github.com/apiportal/abyss-docs/wiki/Register-Business-API)
