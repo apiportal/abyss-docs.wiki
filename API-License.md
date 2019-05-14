@@ -4,10 +4,10 @@ You can do following tasks with licenses:
 * Revise API License
 * Terminate API License
 * Manage Service Level Agreement
-* * Create SLA
-* * Monitor SLA
-* * Report SLA
-* * Version SLA
+  * Create SLA
+  * Monitor SLA
+  * Report SLA
+  * Version SLA
 * Manage Legal Agreement
 * Manage License Terms
 
