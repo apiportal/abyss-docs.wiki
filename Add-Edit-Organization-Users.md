@@ -6,3 +6,7 @@ Organization Admin can add user to own Organization as shown below:
 * Click x on the name of user to remove from Organization
 * Click Save button
 
+
+![organization-edit2](https://user-images.githubusercontent.com/46715554/57705876-55880080-766d-11e9-830e-b7a701eca468.png)
+
+![organization-edit3](https://user-images.githubusercontent.com/46715554/57705856-4c972f00-766d-11e9-83d4-a82a1b87ace2.png)
