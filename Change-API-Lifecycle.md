@@ -1,5 +1,7 @@
 You can change API Lifecycle
 
+https://app.swaggerhub.com/apis/ProPlanet/DataProcessor/1.0.0
+
 * Select an API
 * Click Change API Lifecycle button from dropdown menu.
 * Select a state
