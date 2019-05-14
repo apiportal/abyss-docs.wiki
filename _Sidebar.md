@@ -1,4 +1,10 @@
 [Home](https://github.com/apiportal/abyss-docs/wiki)
+* Manage API
+  * Manage Business API
+    * Register Business API
+    * Modify Business API
+
+
 * License Management
   * [API License](https://github.com/apiportal/abyss-docs/wiki/API-License)  
   *  [Create New License](https://github.com/apiportal/abyss-docs/wiki/Create-New-License)
