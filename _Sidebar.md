@@ -30,6 +30,7 @@
 * Manage Administration
   * Manage Organization
      * Create Organization
+     * Edit Organization
   * Manage Roles
   * Manage Users
   * Manage Groups
