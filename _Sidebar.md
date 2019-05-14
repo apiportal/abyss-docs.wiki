@@ -20,6 +20,7 @@
 
 * Manage Contracts
 
+* Monitor APIs
 
 * Manage User Profile
   * [Edit User Profile](https://github.com/apiportal/abyss-docs/wiki/Edit-User-Profile)
