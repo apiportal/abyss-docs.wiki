@@ -3,7 +3,10 @@
   * Manage Business API
     * [Register Business API](https://github.com/apiportal/abyss-docs/wiki/Register-Business-API)
     * [Modify Business API](https://github.com/apiportal/abyss-docs/wiki/Modify-Business-API)
-
+  * Manage Proxy API
+    * View My Proxy APIs
+    * Create Proxy API
+    * Manage Proxy API
 
 * License Management
   * [API License](https://github.com/apiportal/abyss-docs/wiki/API-License)  
