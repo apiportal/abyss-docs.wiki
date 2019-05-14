@@ -12,3 +12,5 @@ To create a new Organization on Abyss portal:
 * Type Url
 * Click Save button
 
+
+![organization-add](https://user-images.githubusercontent.com/46715554/57703640-22dc0900-7669-11e9-8cf5-993b46188e8c.png)
