@@ -22,7 +22,7 @@
   * Manage Dashboard
   * Manage Notification
   * Manage Widgets
-  * Signup to Abyss Platform
+  * [Signup to Abyss Platform](https://github.com/apiportal/abyss-docs/wiki/Signup-to-Abyss-Platform)
   * Reset Password
   * Change Password
   * Forgot Password
