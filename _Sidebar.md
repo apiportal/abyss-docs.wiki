@@ -29,7 +29,7 @@
 
 * Manage Administration
   * Manage Organization
-     * Create Organization
+     * [Create Organization](https://github.com/apiportal/abyss-docs/wiki/Create-Organization)
      * Edit Organization
   * Manage Roles
   * Manage Users
