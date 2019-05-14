@@ -2,7 +2,7 @@
 * Manage API
   * [View APIs](https://github.com/apiportal/abyss-docs/wiki/View-APIs)
   * API Lifecycle
-    * Change API Lifecycle
+    * [Change API Lifecycle](https://github.com/apiportal/abyss-docs/wiki/Change-API-Lifecycle)
 
   * Manage Business API
     * [Register Business API](https://github.com/apiportal/abyss-docs/wiki/Register-Business-API)
