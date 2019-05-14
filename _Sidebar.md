@@ -26,4 +26,4 @@
   * [Signup to Abyss Platform](https://github.com/apiportal/abyss-docs/wiki/Signup-to-Abyss-Platform)
   * Reset Password
   * Change Password
-  * Forgot Password
+  * [Forgot Password](https://github.com/apiportal/abyss-docs/wiki/Forgot-Your-Password)
