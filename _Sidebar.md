@@ -23,6 +23,10 @@
   * [Edit Policy](https://github.com/apiportal/abyss-docs/wiki/Edit-Policy)
 
 * Manage APPs
+  * Create APP
+  * Edit APP
+  * Share APP
+
 * Manage Contracts
 
 * Monitor APIs
