@@ -7,3 +7,5 @@ To create a new version;
 * Click Create New Version
 
 Version Proxy API is created on draft state. You can edit and change state of version API.
+
+![apieditor-version-change](https://user-images.githubusercontent.com/46715554/57707658-a64d2880-7670-11e9-9804-c3b4f7ded18c.png)
