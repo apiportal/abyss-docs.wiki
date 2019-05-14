@@ -14,4 +14,6 @@ You can create a License by followinf steps:
   * Policy Active on Business Request
   * Policy Active on Business Response
 * Click ADD button.
+
+
 ![Add-new-policy](https://user-images.githubusercontent.com/46715554/57688345-e0550500-7645-11e9-9f8a-2de7af0a61cf.png)
