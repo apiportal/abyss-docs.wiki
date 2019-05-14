@@ -2,7 +2,7 @@
 * Manage API
   * Manage Business API
     * [Register Business API](https://github.com/apiportal/abyss-docs/wiki/Register-Business-API)
-    * Modify Business API
+    * [Modify Business API](https://github.com/apiportal/abyss-docs/wiki/Modify-Business-API)
 
 
 * License Management
