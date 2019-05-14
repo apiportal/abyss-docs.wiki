@@ -22,6 +22,7 @@
   * [Create New Policy](https://github.com/apiportal/abyss-docs/wiki/Create-New-Policy)
   * [Edit Policy](https://github.com/apiportal/abyss-docs/wiki/Edit-Policy)
 
+* Manage APPs
 * Manage Contracts
 
 * Monitor APIs
