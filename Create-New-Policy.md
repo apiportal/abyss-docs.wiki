@@ -18,4 +18,3 @@ You can create a License by followinf steps:
 
 ![Add-new-policy](https://user-images.githubusercontent.com/46715554/57688345-e0550500-7645-11e9-9f8a-2de7af0a61cf.png)
 
-![policyview](https://user-images.githubusercontent.com/46715554/57707843-faf0a380-7670-11e9-94bb-8cdbb462f7ae.png)
