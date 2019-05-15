@@ -11,8 +11,4 @@ You can publish an API by following below steps:
 Now your API is published.
 
 
-
-
-.Poblising API Screen
-[Figure 1]
-image::images/publisingapi.jpg[]
+![publisingapi](https://user-images.githubusercontent.com/46715554/57769495-ba4b6580-7716-11e9-85d7-9b872cfe67ff.jpg)
