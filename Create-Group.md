@@ -11,3 +11,6 @@ Organization Admin can create group as follows:
   * Select Effective End Date
   * Type Description
 * Click Save Button.
+
+
+![group-add](https://user-images.githubusercontent.com/46715554/57759702-29b75a00-7703-11e9-94b6-67de58219277.png)
