@@ -1,5 +1,6 @@
 [Home](https://github.com/apiportal/abyss-docs/wiki)
-* Manage API
+<details><summary>Manage API</summary><p>
+
   * [View APIs](https://github.com/apiportal/abyss-docs/wiki/View-APIs)
   * API Lifecycle
     * [Change API Lifecycle](https://github.com/apiportal/abyss-docs/wiki/Change-API-Lifecycle)
@@ -11,29 +12,49 @@
     * [Create Proxy API](https://github.com/apiportal/abyss-docs/wiki/Create-Proxy-API)
     * [Modify Proxy API](https://github.com/apiportal/abyss-docs/wiki/Modify-Proxy-API)
   * [Version API](https://github.com/apiportal/abyss-docs/wiki/Version-API)
-
   * Publish API
-* Manage License
+
+</p></details>
+
+<details><summary>Manage License</summary><p>
+
   * [API License](https://github.com/apiportal/abyss-docs/wiki/API-License)  
   *  [Create New License](https://github.com/apiportal/abyss-docs/wiki/Create-New-License)
   * [Manage SLA](https://github.com/apiportal/abyss-docs/wiki/SLA-Management)
 
-* Manage Policies
+</p></details>
+
+<details><summary>Manage Policies</summary><p> 
+
   * [Manage Policy](https://github.com/apiportal/abyss-docs/wiki/Manage-Policy)
   * [Create New Policy](https://github.com/apiportal/abyss-docs/wiki/Create-New-Policy)
   * [Edit Policy](https://github.com/apiportal/abyss-docs/wiki/Edit-Policy)
+
+</p></details>
+
+<details><summary>Manage APPs</summary><p> 
 
 * [Manage APPs](https://github.com/apiportal/abyss-docs/wiki/Manage-APPs)
   * Create APP
   * Edit APP
   * Share APP
 
-* Manage Contracts
+</p></details>
 
-* Discover APIs
-* Monitor APIs
+<details><summary>Manage Contracts</summary><p> 
 
-* Manage User Profile
+</p></details>
+
+<details><summary>Discover APIs</summary><p> 
+
+</p></details>
+
+<details><summary>Monitor APIs</summary><p> 
+
+</p></details>
+
+<details><summary>Manage User Profile</summary><p> 
+
   * [Edit User Profile](https://github.com/apiportal/abyss-docs/wiki/Edit-User-Profile)
   * Manage Dashboard
   * Manage Notifications
@@ -43,7 +64,10 @@
   * [Change Password](https://github.com/apiportal/abyss-docs/wiki/Change-Password)
   * [Forgot Password](https://github.com/apiportal/abyss-docs/wiki/Forgot-Password)
 
-* Manage Administration
+</p></details>
+
+<details><summary>Manage Administration</summary><p> 
+
   * Manage Organization
      * [Create Organization](https://github.com/apiportal/abyss-docs/wiki/Create-Organization)
      * [Edit Organization](https://github.com/apiportal/abyss-docs/wiki/Edit-Ogranization)
@@ -56,3 +80,5 @@
   * Manage Identity Managers
   * Manage Access Managers
   * Manage Permissions
+
+</p></details>
