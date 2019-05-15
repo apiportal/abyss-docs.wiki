@@ -34,7 +34,7 @@
 
 <details><summary>Manage APPs</summary><p> 
 
-* [Manage APPs](https://github.com/apiportal/abyss-docs/wiki/Manage-APPs)
+  * [Manage APPs](https://github.com/apiportal/abyss-docs/wiki/Manage-APPs)
   * Create APP
   * Edit APP
   * Share APP
