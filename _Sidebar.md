@@ -68,13 +68,13 @@
 
 <details><summary>Manage Administration</summary><p> 
 
-<details><summary>Manage Organizatiion</summary><p>
+ <details><summary>Manage Organizatiion</summary><p>
 
      * [Create Organization](https://github.com/apiportal/abyss-docs/wiki/Create-Organization)
      * [Edit Organization](https://github.com/apiportal/abyss-docs/wiki/Edit-Ogranization)
      * [Add/Edit Organization Users]( https://github.com/apiportal/abyss-docs/wiki/Add-Edit-Organization-Users)
 
-</p></details>
+ </p></details>
 
   * [Manage Roles](https://github.com/apiportal/abyss-docs/wiki/Manage-Roles)
   * Manage Users
