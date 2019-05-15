@@ -12,6 +12,7 @@
     * [Modify Proxy API](https://github.com/apiportal/abyss-docs/wiki/Modify-Proxy-API)
   * [Version API](https://github.com/apiportal/abyss-docs/wiki/Version-API)
 
+  * Publish API
 * Manage License
   * [API License](https://github.com/apiportal/abyss-docs/wiki/API-License)  
   *  [Create New License](https://github.com/apiportal/abyss-docs/wiki/Create-New-License)
