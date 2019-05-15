@@ -29,6 +29,7 @@
 
 * Manage Contracts
 
+* Discover APIs
 * Monitor APIs
 
 * Manage User Profile
