@@ -52,3 +52,4 @@
   * Manage Approvals
   * Manage Identity Managers
   * Manage Access Managers
+  * Manage Permissions
