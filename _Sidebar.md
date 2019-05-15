@@ -49,7 +49,7 @@
   * [Manage Roles](https://github.com/apiportal/abyss-docs/wiki/Manage-Roles)
   * Manage Users
   * Manage Groups
-  * Manage Approvals
+  * [Manage Approvals](https://github.com/apiportal/abyss-docs/wiki/Manage-Approvals)
   * Manage Identity Managers
   * Manage Access Managers
   * Manage Permissions
