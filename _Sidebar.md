@@ -48,7 +48,7 @@
      * [Add/Edit Organization Users]( https://github.com/apiportal/abyss-docs/wiki/Add-Edit-Organization-Users)
   * [Manage Roles](https://github.com/apiportal/abyss-docs/wiki/Manage-Roles)
   * Manage Users
-  * Manage Groups
+  * [Manage Groups](https://github.com/apiportal/abyss-docs/wiki/Manage-Groups)
   * [Manage Approvals](https://github.com/apiportal/abyss-docs/wiki/Manage-Approvals)
   * Manage Identity Managers
   * Manage Access Managers
