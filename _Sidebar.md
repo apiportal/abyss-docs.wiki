@@ -50,3 +50,5 @@
   * Manage Users
   * Manage Groups
   * Manage Approvals
+  * Manage Identity Managers
+  * Manage Access Managers
