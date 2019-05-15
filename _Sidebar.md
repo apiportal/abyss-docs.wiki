@@ -68,9 +68,6 @@
 
 <details><summary>Manage Administration</summary><p> 
 
- 
-  * Manage Organization
-
    <details><summary>Manage Organizatiion</summary><p>
 
      * [Create Organization](https://github.com/apiportal/abyss-docs/wiki/Create-Organization)
